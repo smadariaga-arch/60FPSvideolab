@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "keJPsJr/Eq4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sebam\\AgenteMaestro\\AgenteMaestro.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sebam\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\sebam\\.nuget\\packages\\system.drawing.common\\8.0.0\\system.drawing.common.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

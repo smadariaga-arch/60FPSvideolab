@@ -1,0 +1,4 @@
+C:\Users\sebam\AgenteMaestro\obj\Debug\net8.0-windows\AgenteMaestro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebam\AgenteMaestro\obj\Debug\net8.0-windows\AgenteMaestro.AssemblyInfoInputs.cache
+C:\Users\sebam\AgenteMaestro\obj\Debug\net8.0-windows\AgenteMaestro.AssemblyInfo.cs
+C:\Users\sebam\AgenteMaestro\obj\Debug\net8.0-windows\AgenteMaestro.csproj.CoreCompileInputs.cache
